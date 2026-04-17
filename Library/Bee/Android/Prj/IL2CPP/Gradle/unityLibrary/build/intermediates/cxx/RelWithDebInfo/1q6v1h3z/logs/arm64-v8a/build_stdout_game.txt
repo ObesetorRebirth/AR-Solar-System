@@ -1,0 +1,2 @@
+ninja: Entering directory `/home/viktor/AR-Solar-System/.utmp/RelWithDebInfo/1q6v1h3z/arm64-v8a'
+ninja: no work to do.

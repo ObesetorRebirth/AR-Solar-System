@@ -1,0 +1,309 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.UnityTechnologies.com.unity.template.urpblank"
+4    android:installLocation="preferExternal"
+5    android:versionCode="1"
+6    android:versionName="0.1.0" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="29"
+10        android:targetSdkVersion="36" />
+11
+12    <supports-screens
+12-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:3-163
+13        android:anyDensity="true"
+13-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:135-160
+14        android:largeScreens="true"
+14-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:78-105
+15        android:normalScreens="true"
+15-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:49-77
+16        android:smallScreens="true"
+16-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:21-48
+17        android:xlargeScreens="true" />
+17-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:106-134
+18
+19    <uses-permission android:name="android.permission.INTERNET" />
+19-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:8:5-67
+19-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:8:22-64
+20    <uses-permission android:name="android.permission.CAMERA" />
+20-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:5-65
+20-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:9:22-62
+21
+22    <uses-feature android:glEsVersion="0x00030000" />
+22-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:5-54
+22-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:11:19-51
+23    <uses-feature
+23-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:12:5-14:36
+24        android:name="android.hardware.camera"
+24-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:13:9-47
+25        android:required="true" />
+25-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:14:9-33
+26    <uses-feature
+26-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:15:5-17:36
+27        android:name="android.hardware.camera.autofocus"
+27-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:16:9-57
+28        android:required="false" />
+28-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:17:9-33
+29    <uses-feature
+29-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:18:5-20:36
+30        android:name="android.hardware.camera.front"
+30-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:19:9-53
+31        android:required="false" />
+31-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:20:9-33
+32    <uses-feature
+32-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:21:5-23:36
+33        android:name="android.hardware.touchscreen"
+33-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:22:9-52
+34        android:required="false" />
+34-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:23:9-33
+35    <uses-feature
+35-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:24:5-26:36
+36        android:name="android.hardware.touchscreen.multitouch"
+36-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:25:9-63
+37        android:required="false" />
+37-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:26:9-33
+38    <uses-feature
+38-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:27:5-29:36
+39        android:name="android.hardware.touchscreen.multitouch.distinct"
+39-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:28:9-72
+40        android:required="false" />
+40-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:29:9-33
+41
+42    <queries>
+42-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:20:5-27:15
+43        <package android:name="com.google.ar.core" />
+43-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:21:9-54
+43-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:21:18-51
+44        <package android:name="com.android.vending" />
+44-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:22:9-55
+44-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:22:18-52
+45
+46        <intent>
+46-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:24:9-26:18
+47            <action android:name="com.google.android.play.core.install.BIND_INSTALL_SERVICE" />
+47-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:25:13-96
+47-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:25:21-93
+48        </intent>
+49    </queries>
+50    <!--
+51        Required by Vuforia: Add this permission to access IMU sensors at high rate
+52        for device tracker functionality on Android 12+.
+53    -->
+54    <uses-permission android:name="android.permission.HIGH_SAMPLING_RATE_SENSORS" /> <!-- Required by Vuforia: Add this permission to allow checking of network. -->
+54-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:16:5-85
+54-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:16:22-82
+55    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+55-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:19:5-79
+55-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:19:22-76
+56
+57    <permission
+57-->[androidx.core:core:1.9.0] /home/viktor/.gradle/caches/8.13/transforms/be77c46ed06dff3978acddc251705f26/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+58        android:name="com.UnityTechnologies.com.unity.template.urpblank.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+58-->[androidx.core:core:1.9.0] /home/viktor/.gradle/caches/8.13/transforms/be77c46ed06dff3978acddc251705f26/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+59        android:protectionLevel="signature" />
+59-->[androidx.core:core:1.9.0] /home/viktor/.gradle/caches/8.13/transforms/be77c46ed06dff3978acddc251705f26/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+60
+61    <uses-permission android:name="com.UnityTechnologies.com.unity.template.urpblank.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+61-->[androidx.core:core:1.9.0] /home/viktor/.gradle/caches/8.13/transforms/be77c46ed06dff3978acddc251705f26/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+61-->[androidx.core:core:1.9.0] /home/viktor/.gradle/caches/8.13/transforms/be77c46ed06dff3978acddc251705f26/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+62
+63    <application
+63-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:3-83
+64        android:appCategory="game"
+64-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:32:9-35
+65        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+65-->[androidx.core:core:1.9.0] /home/viktor/.gradle/caches/8.13/transforms/be77c46ed06dff3978acddc251705f26/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+66        android:enableOnBackInvokedCallback="true"
+66-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:33:9-51
+67        android:extractNativeLibs="true"
+68        android:icon="@mipmap/app_icon"
+68-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:16-47
+69        android:label="@string/app_name" >
+69-->/home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:48-80
+70        <meta-data
+70-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:35:9-37:33
+71            android:name="unity.splash-mode"
+71-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:36:13-45
+72            android:value="0" />
+72-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:37:13-30
+73        <meta-data
+73-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:38:9-40:36
+74            android:name="unity.splash-enable"
+74-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:39:13-47
+75            android:value="True" />
+75-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:40:13-33
+76        <meta-data
+76-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:41:9-43:36
+77            android:name="unity.launch-fullscreen"
+77-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:42:13-51
+78            android:value="True" />
+78-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:43:13-33
+79        <meta-data
+79-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:44:9-46:36
+80            android:name="unity.render-outside-safearea"
+80-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:45:13-57
+81            android:value="True" />
+81-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:46:13-33
+82        <meta-data
+82-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:47:9-49:50
+83            android:name="notch.config"
+83-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:48:13-40
+84            android:value="portrait|landscape" />
+84-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:49:13-47
+85        <meta-data
+85-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:50:9-52:36
+86            android:name="unity.auto-report-fully-drawn"
+86-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:51:13-57
+87            android:value="true" />
+87-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:52:13-33
+88        <meta-data
+88-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:53:9-55:36
+89            android:name="unity.strip-engine-code"
+89-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:54:13-51
+90            android:value="true" />
+90-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:55:13-33
+91        <meta-data
+91-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:56:9-58:36
+92            android:name="unity.auto-set-game-state"
+92-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:57:13-53
+93            android:value="true" />
+93-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:58:13-33
+94
+95        <activity
+95-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:60:9-95:20
+96            android:name="com.unity3d.player.UnityPlayerGameActivity"
+96-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:61:13-70
+97            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+97-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:62:13-194
+98            android:enabled="true"
+98-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:63:13-35
+99            android:exported="true"
+99-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:64:13-36
+100            android:hardwareAccelerated="false"
+100-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:65:13-48
+101            android:launchMode="singleTask"
+101-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:66:13-44
+102            android:resizeableActivity="true"
+102-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:67:13-46
+103            android:screenOrientation="fullUser"
+103-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:68:13-49
+104            android:theme="@style/BaseUnityGameActivityTheme" >
+104-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:69:13-62
+105            <intent-filter>
+105-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:70:13-74:29
+106                <category android:name="android.intent.category.LAUNCHER" />
+106-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:71:17-77
+106-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:71:27-74
+107
+108                <action android:name="android.intent.action.MAIN" />
+108-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:73:17-69
+108-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:73:25-66
+109            </intent-filter>
+110
+111            <meta-data
+111-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:76:13-78:40
+112                android:name="unityplayer.UnityActivity"
+112-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:77:17-57
+113                android:value="true" />
+113-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:78:17-37
+114            <meta-data
+114-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:79:13-81:40
+115                android:name="android.app.lib_name"
+115-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:80:17-52
+116                android:value="game" />
+116-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:81:17-37
+117            <meta-data
+117-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:82:13-84:71
+118                android:name="WindowManagerPreference:FreeformWindowSize"
+118-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:83:17-74
+119                android:value="@string/FreeformWindowSize_maximize" />
+119-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:84:17-68
+120            <meta-data
+120-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:85:13-87:79
+121                android:name="WindowManagerPreference:FreeformWindowOrientation"
+121-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:86:17-81
+122                android:value="@string/FreeformWindowOrientation_landscape" />
+122-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:87:17-76
+123            <meta-data
+123-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:88:13-90:40
+124                android:name="notch_support"
+124-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:89:17-45
+125                android:value="true" />
+125-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:90:17-37
+126
+127            <layout
+127-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:92:13-94:44
+128                android:minHeight="300px"
+128-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:93:17-42
+129                android:minWidth="400px" />
+129-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:94:17-41
+130        </activity>
+131
+132        <meta-data
+132-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:97:9-99:40
+133            android:name="com.google.ar.core"
+133-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:98:13-46
+134            android:value="optional" /> <!-- The minimal version code of ARCore APK required for an app using this SDK. -->
+134-->[:unityLibrary] /home/viktor/AR-Solar-System/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/release/processReleaseManifest/AndroidManifest.xml:99:13-37
+135        <meta-data
+135-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:32:9-34:41
+136            android:name="com.google.ar.core.min_apk_version"
+136-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:33:13-62
+137            android:value="241930000" /> <!-- This activity is critical for installing ARCore when it is not already present. -->
+137-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:34:13-38
+138        <activity
+138-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:36:9-42:80
+139            android:name="com.google.ar.core.InstallActivity"
+139-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:37:13-62
+140            android:configChanges="keyboardHidden|orientation|screenSize"
+140-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:38:13-74
+141            android:excludeFromRecents="true"
+141-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:39:13-46
+142            android:exported="false"
+142-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:40:13-37
+143            android:launchMode="singleTop"
+143-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:41:13-43
+144            android:theme="@android:style/Theme.Material.Light.Dialog.Alert" />
+144-->[com.google.ar:core:1.45.0] /home/viktor/.gradle/caches/8.13/transforms/e417ea1df7dca1a62b68e3a549a712a4/transformed/jetified-core-1.45.0/AndroidManifest.xml:42:13-77
+145
+146        <provider
+146-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:25:9-33:20
+147            android:name="com.vuforia.engine.app.VuforiaContentProvider"
+147-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:26:13-73
+148            android:authorities="com.UnityTechnologies.com.unity.template.urpblank.vuforia.share"
+148-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:27:13-65
+149            android:exported="false"
+149-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:28:13-37
+150            android:grantUriPermissions="true" >
+150-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:29:13-47
+151            <meta-data
+151-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:30:13-32:53
+152                android:name="android.support.FILE_PROVIDER_PATHS"
+152-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:31:17-67
+153                android:resource="@xml/filepaths" />
+153-->[:VuforiaEngine:] /home/viktor/.gradle/caches/8.13/transforms/e48b9eaff6fd4a6e14c014b39765cfa8/transformed/jetified-VuforiaEngine/AndroidManifest.xml:32:17-50
+154        </provider>
+155        <provider
+155-->[androidx.emoji2:emoji2:1.2.0] /home/viktor/.gradle/caches/8.13/transforms/2913b8afe4715d12e594686c39a3893b/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+156            android:name="androidx.startup.InitializationProvider"
+156-->[androidx.emoji2:emoji2:1.2.0] /home/viktor/.gradle/caches/8.13/transforms/2913b8afe4715d12e594686c39a3893b/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+157            android:authorities="com.UnityTechnologies.com.unity.template.urpblank.androidx-startup"
+157-->[androidx.emoji2:emoji2:1.2.0] /home/viktor/.gradle/caches/8.13/transforms/2913b8afe4715d12e594686c39a3893b/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+158            android:exported="false" >
+158-->[androidx.emoji2:emoji2:1.2.0] /home/viktor/.gradle/caches/8.13/transforms/2913b8afe4715d12e594686c39a3893b/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+159            <meta-data
+159-->[androidx.emoji2:emoji2:1.2.0] /home/viktor/.gradle/caches/8.13/transforms/2913b8afe4715d12e594686c39a3893b/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+160                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+160-->[androidx.emoji2:emoji2:1.2.0] /home/viktor/.gradle/caches/8.13/transforms/2913b8afe4715d12e594686c39a3893b/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+161                android:value="androidx.startup" />
+161-->[androidx.emoji2:emoji2:1.2.0] /home/viktor/.gradle/caches/8.13/transforms/2913b8afe4715d12e594686c39a3893b/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+162            <meta-data
+162-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/viktor/.gradle/caches/8.13/transforms/37b02677db764a861e1f57aff5615844/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+163                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+163-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/viktor/.gradle/caches/8.13/transforms/37b02677db764a861e1f57aff5615844/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+164                android:value="androidx.startup" />
+164-->[androidx.lifecycle:lifecycle-process:2.4.1] /home/viktor/.gradle/caches/8.13/transforms/37b02677db764a861e1f57aff5615844/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+165        </provider>
+166    </application>
+167
+168</manifest>

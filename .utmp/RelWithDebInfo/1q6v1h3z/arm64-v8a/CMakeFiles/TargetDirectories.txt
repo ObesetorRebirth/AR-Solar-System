@@ -1,0 +1,5 @@
+/home/viktor/AR-Solar-System/.utmp/RelWithDebInfo/1q6v1h3z/arm64-v8a/CMakeFiles/edit_cache.dir
+/home/viktor/AR-Solar-System/.utmp/RelWithDebInfo/1q6v1h3z/arm64-v8a/CMakeFiles/rebuild_cache.dir
+/home/viktor/AR-Solar-System/.utmp/RelWithDebInfo/1q6v1h3z/arm64-v8a/GameActivity/CMakeFiles/game.dir
+/home/viktor/AR-Solar-System/.utmp/RelWithDebInfo/1q6v1h3z/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+/home/viktor/AR-Solar-System/.utmp/RelWithDebInfo/1q6v1h3z/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir

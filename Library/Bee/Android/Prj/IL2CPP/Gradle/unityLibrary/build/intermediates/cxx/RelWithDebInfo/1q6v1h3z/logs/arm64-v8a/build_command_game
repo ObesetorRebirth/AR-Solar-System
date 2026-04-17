@@ -1,0 +1,4 @@
+/home/viktor/Unity/Hub/Editor/6000.4.2f1/Editor/Data/PlaybackEngines/AndroidPlayer/SDK/cmake/3.22.1/bin/ninja \
+  -C \
+  /home/viktor/AR-Solar-System/.utmp/RelWithDebInfo/1q6v1h3z/arm64-v8a \
+  game

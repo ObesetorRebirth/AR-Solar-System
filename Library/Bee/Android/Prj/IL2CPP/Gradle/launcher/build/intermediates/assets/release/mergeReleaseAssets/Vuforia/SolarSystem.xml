@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="Jupiter" size="0.100000 0.099635" />
+    <ImageTarget name="Mars" size="0.100000 0.100000" />
+    <ImageTarget name="Earth" size="0.100000 0.100000" />
+  </Tracking>
+</QCARConfig>
