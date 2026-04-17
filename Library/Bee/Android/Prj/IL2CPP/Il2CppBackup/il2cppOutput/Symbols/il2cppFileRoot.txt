@@ -1,1 +1,0 @@
-/home/viktor/AR-Solar-System/Library/Bee/artifacts/Android/il2cppOutput/cpp
